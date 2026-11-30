@@ -69,3 +69,10 @@ htmlcov/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+*.exe
+*.bat
+*.cfg
+*.ps1
+# Downloaded ML models
+models/

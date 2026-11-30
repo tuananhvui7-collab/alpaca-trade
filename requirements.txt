@@ -5,6 +5,7 @@ numpy
 matplotlib
 streamlit
 plotly
+tiktoken
 
 # --- API Server ---
 fastapi
