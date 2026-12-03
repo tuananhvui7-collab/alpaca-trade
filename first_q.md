@@ -97,4 +97,6 @@ Tìm các trục tọa độ mới (các thành phần chính $PC_1, PC_2, \dots
 
 ---
 
+Giảm chiều khó quá. Có lẽ tôi sẽ ôn cuối . 
+
 👉 **Bạn có muốn cùng tôi làm ngay một bài toán ví dụ bằng số cụ thể (cho số nhỏ dễ bấm máy tính) để bạn thực hành tính tay và so sánh các bước không?**
