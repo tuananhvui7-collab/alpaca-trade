@@ -1,0 +1,9 @@
+CREATE TABLE activity (
+    id integer,
+    title varchar(50),
+    category varchar(20),
+    difficulty integer,
+    created_at timestamp
+
+    primary key (id)
+)
